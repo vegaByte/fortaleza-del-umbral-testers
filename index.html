@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fortaleza del Umbral · testers</title>
+<link rel="icon" href="img/icono.png">
+<style>
+  :root { --bg:#151a24; --card:#1f2633; --text:#e9e4d8; --muted:#a9b0bd; --amber:#f0a33a; --mint:#7fe0c0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { position:relative; }
+  header img { width:100%; max-height:62vh; object-fit:cover; display:block; }
+  header .t { position:absolute; left:0; right:0; bottom:0; padding:28px 6vw; background:linear-gradient(transparent, rgba(10,12,18,.92)); }
+  h1 { margin:0; font-size:clamp(28px,5vw,52px); }
+  header p { margin:.3em 0 0; color:var(--muted); }
+  main { max-width:960px; margin:0 auto; padding:24px 6vw 60px; }
+  h2 { color:var(--amber); margin-top:2em; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
+  .card { background:var(--card); border-radius:14px; padding:16px 18px; }
+  .card b { color:var(--mint); }
+  a { color:var(--mint); }
+  .btn { display:inline-block; background:var(--mint); color:#10231c; font-weight:700; padding:12px 18px; border-radius:12px; text-decoration:none; margin:6px 8px 6px 0; }
+  .btn.alt { background:var(--card); color:var(--text); }
+  .shots img { width:100%; border-radius:12px; }
+  .tag { font-size:13px; background:#3a2f1c; color:var(--amber); border-radius:8px; padding:2px 8px; margin-left:6px; }
+  footer { color:var(--muted); font-size:14px; text-align:center; padding:30px; }
+</style>
+</head>
+<body>
+<header>
+  <img src="img/portada.jpg" alt="Las cuatro clases y el lobo frente a la puerta de la fortaleza">
+  <div class="t">
+    <h1>Fortaleza del Umbral</h1>
+    <p>Prototipo cooperativo de Roblox · versión de prueba privada</p>
+  </div>
+</header>
+<main>
+  <p>Gracias por probar el juego. Es un <b>prototipo</b>: lo que queremos saber es si <b>pelear se siente bien</b> y si <b>se entiende sin que nadie te lo explique</b>.</p>
+  <a class="btn" href="guias/v0.2-cuatro-clases.html">Guía para testers (4 clases)</a>
+  <a class="btn alt" href="novedades.html">Novedades de cada versión</a>
+
+  <h2>De qué va</h2>
+  <p>Cruzas 5 salas llenas de enemigos y al final peleas contra el <b>Guardián del Umbral</b>, un jefe con 3 fases. Una partida dura unos 6 o 7 minutos. Solo o con hasta 3 amigos.</p>
+
+  <h2>Las clases</h2>
+  <div class="grid">
+    <div class="card"><b>Guerrero</b> · Fácil<br>Cuerpo a cuerpo. Aguanta mucho y atrae a los enemigos.</div>
+    <div class="card"><b>Cazador</b> · Media <span class="tag">nuevo</span><br>A distancia, con un lobo. Marca a un enemigo para que todos le hagan más daño.</div>
+    <div class="card"><b>Chamán</b> · Media <span class="tag">nuevo</span><br>Tótems que curan y lanzan rayos. El que mejor ayuda al grupo.</div>
+    <div class="card"><b>Mago</b> · Difícil<br>Congela y hace daño en área, pero es frágil: muévete mucho.</div>
+  </div>
+
+  <h2>Así se ve</h2>
+  <div class="grid shots">
+    <img src="img/seleccion-tablet.jpg" alt="Pantalla para elegir clase en una tablet">
+    <img src="img/combate-tablet.jpg" alt="Combate en tablet con el joystick a la izquierda y los botones a la derecha">
+  </div>
+
+  <h2>Lo más importante</h2>
+  <div class="grid">
+    <div class="card"><b>El rojo es peligro.</b> Sal del círculo rojo antes de que se llene.</div>
+    <div class="card"><b>Esquiva</b> para ser invulnerable un instante. Tienes 2 cargas.</div>
+    <div class="card"><b>Si mueres, no pierdes nada.</b> Vuelves al anillo ámbar.</div>
+    <div class="card"><b>¿Va lento?</b> En el refugio activa «Gráficos bajos».</div>
+  </div>
+
+  <h2>Cómo entrar</h2>
+  <p>El juego es <b>privado</b>: solo entra quien está invitado. Si te invitaron, búscalo en Roblox con la cuenta que diste. Sin chat, sin tienda y sin Robux.</p>
+</main>
+<footer>Fortaleza del Umbral · prototipo · personajes, arte y música originales</footer>
+</body>
+</html>
