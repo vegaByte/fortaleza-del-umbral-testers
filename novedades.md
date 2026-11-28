@@ -6,7 +6,7 @@ title: Novedades
 
 [← Volver al inicio](./)
 
-## v0.2 · 4 clases · *se publica en Roblox en breve*
+## v0.2 · 4 clases · *publicada el 28-nov-2026*
 
 - **Dos clases nuevas:**
   - **Cazador:** ataca a distancia y lleva un lobo que pelea a su lado. Marca a un enemigo para que todo el grupo le haga más daño.
@@ -17,7 +17,7 @@ title: Novedades
 - **Equilibrio:** el Chamán hace más daño y el lobo del Cazador aguanta más.
 - [Guía para testers de esta versión](guias/v0.2-cuatro-clases.html)
 
-## v0.1 · Guerrero y Mago · *publicada*
+## v0.1 · Guerrero y Mago · *reemplazada por la v0.2*
 
 - Primera versión de prueba: 5 salas y el jefe Guardián del Umbral, con 3 fases.
 - Dos clases: Guerrero y Mago, con un combo secreto entre las dos.
