@@ -6,7 +6,18 @@ title: Novedades
 
 [← Volver al inicio](./)
 
-## v0.2 · 4 clases · *publicada el 28-nov-2026*
+## v0.3 · cripta e interfaz nueva · *publicada el 28-nov-2026*
+
+- **Salas nuevas:** las 5 salas ahora parecen una cripta, con piedra oscura, detalles de cobre y lámparas ámbar. La escena es más clara para verla bien en el teléfono.
+- **Botones con dibujos:** cada habilidad tiene su icono, y el botón muestra cuánto falta para volver a usarla.
+- **Elegir clase es más fácil:** 4 tarjetas con una frase para cada clase («Protege al equipo», «Cura al equipo», «Dispara de lejos con su lobo», «Magia contra muchos») y su dificultad.
+- **Barra del jefe** con su vida y su fase, y avisos de combo y de punto de control que no tapan la pelea.
+- **Resumen al terminar:** tiempo, muertes, combos, XP, oro y botín.
+- **Herrero renovado,** con pestañas, y los botones que no se pueden usar dicen por qué.
+- **Gráficos en 3 niveles:** Normales, Bajos y Mínimos. Los avisos de peligro siempre se ven.
+- [Guía para testers de esta versión](guias/v0.3-cripta.html)
+
+## v0.2 · 4 clases · *reemplazada por la v0.3*
 
 - **Dos clases nuevas:**
   - **Cazador:** ataca a distancia y lleva un lobo que pelea a su lado. Marca a un enemigo para que todo el grupo le haga más daño.
