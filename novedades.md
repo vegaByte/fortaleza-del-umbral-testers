@@ -6,7 +6,30 @@ title: Novedades
 
 [← Volver al inicio](./)
 
-## v0.3 · cripta e interfaz nueva · *publicada el 28-nov-2026*
+## v0.5.1 · jefe más exigente y progreso guardado · *publicada el 30-nov-2026*
+
+- **Tu progreso se guarda:** nivel, XP, oro, equipo, mejoras del herrero y la última clase elegida. Se guarda cada minuto y al salir. Si algo falla al cargar, puedes jugar igual y verás un aviso de que esa partida no se guardará.
+- **Barrido más difícil:** avisa menos tiempo antes, gira más rápido y llega más lejos. Hay que esquivarlo. Desde el segundo Barrido salen dos zonas a la vez.
+- **Juicio del Umbral más rápido:** carga en 3 segundos y la barra dice solo «¡Córtalo o al pilar!».
+- **Última fase con esbirros:** salen enemigos al entrar en la fase y después de cada Juicio.
+- [Guía para testers de esta versión](guias/v0.5.1-jefe-y-progreso.html)
+
+## v0.5 · jefe por fases · *reemplazada por la v0.5.1*
+
+- El Guardián del Umbral tiene 4 ataques nuevos: **Castigo** (esquiva justo y se tambalea), **Cristales** (rompe 3 para quitarle el escudo), **Barrido** (una zona roja que gira) y **Juicio del Umbral** (córtalo o escóndete tras un pilar).
+- Los avisos del jefe salen arriba, debajo de su barra, y una línea te dice qué hacer en cada fase.
+- Nueva tarjeta al subir de nivel y barra de XP.
+
+## v0.4 · se ve y se oye mejor · *versiones 0.4 a 0.4.4, reemplazadas por la v0.5*
+
+- **Sonido:** golpes de armas y música distinta en cada zona.
+- **Efectos de combate** más vistosos, con una pausa cortita al golpear para que se sienta el impacto.
+- **Guerrero con aspecto nuevo** y botones de habilidad rediseñados: el ataque y la esquiva quedan grandes junto al pulgar.
+- **Una luz ámbar** te guía a la puerta de salida cuando limpias una sala.
+- **El tajo sale hacia donde apuntas,** y los números de daño suben en curva sin taparse.
+- En teléfono, las tarjetas para elegir clase se leen mejor.
+
+## v0.3 · cripta e interfaz nueva · *reemplazada por la v0.4*
 
 - **Salas nuevas:** las 5 salas ahora parecen una cripta, con piedra oscura, detalles de cobre y lámparas ámbar. La escena es más clara para verla bien en el teléfono.
 - **Botones con dibujos:** cada habilidad tiene su icono, y el botón muestra cuánto falta para volver a usarla.
